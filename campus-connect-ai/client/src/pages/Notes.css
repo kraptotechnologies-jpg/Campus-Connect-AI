@@ -1,0 +1,184 @@
+/* src/pages/Notes.css */
+
+.notesPage {
+
+  display: flex;
+
+  background: #040816;
+
+  min-height: 100vh;
+
+  color: white;
+}
+
+.notesContainer {
+
+  flex: 1;
+
+  margin-left: 240px;
+
+  padding: 40px;
+}
+
+.notesHeader h1 {
+
+  font-size: 55px;
+
+  font-weight: 800;
+}
+
+.notesHeader p {
+
+  color: #9ca3af;
+
+  margin-top: 10px;
+
+  font-size: 18px;
+}
+
+.notesInputBox {
+
+  margin-top: 35px;
+
+  display: flex;
+
+  gap: 20px;
+}
+
+.notesInputBox input {
+
+  flex: 1;
+
+  height: 70px;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 20px;
+
+  padding: 0 25px;
+
+  background: #111827;
+
+  color: white;
+
+  font-size: 18px;
+}
+
+.notesInputBox button {
+
+  width: 240px;
+
+  border: none;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.notesInputBox button:hover {
+
+  transform: scale(1.05);
+}
+
+.pdfBtnBox {
+
+  margin-top: 25px;
+}
+
+.pdfBtn {
+
+  width: 250px;
+
+  height: 65px;
+
+  border: none;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color: white;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.pdfBtn:hover {
+
+  transform: scale(1.05);
+}
+
+.notesOutput {
+
+  margin-top: 35px;
+
+  background: #0b1020;
+
+  border-radius: 30px;
+
+  padding: 35px;
+
+  min-height: 500px;
+
+  line-height: 1.9;
+
+  border:
+    1px solid rgba(255,255,255,0.05);
+
+  overflow-x: auto;
+}
+
+.notesOutput h1,
+.notesOutput h2,
+.notesOutput h3 {
+
+  color: #a855f7;
+
+  margin-top: 20px;
+}
+
+.notesOutput p {
+
+  margin-top: 12px;
+}
+
+.notesOutput ul {
+
+  margin-left: 20px;
+
+  margin-top: 10px;
+}
+
+.loadingBox {
+
+  font-size: 24px;
+
+  color: #c084fc;
+}

@@ -1,0 +1,197 @@
+/* src/pages/Profile.css */
+
+.profilePage {
+
+  display: flex;
+
+  background: #040816;
+
+  min-height: 100vh;
+
+  color: white;
+}
+
+.profileContainer {
+
+  flex: 1;
+
+  margin-left: 240px;
+
+  padding: 30px;
+}
+
+/* HEADER */
+
+.profileHeader {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  padding: 28px;
+
+  border-radius: 28px;
+}
+
+.profileAvatar {
+
+  width: 90px;
+
+  height: 90px;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #7c3aed;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 38px;
+
+  font-weight: 800;
+}
+
+.profileHeader h1 {
+
+  font-size: 34px;
+}
+
+.profileHeader p {
+
+  margin-top: 8px;
+}
+
+/* CARD */
+
+.profileCard {
+
+  margin-top: 24px;
+
+  background: #0b1020;
+
+  padding: 28px;
+
+  border-radius: 28px;
+}
+
+.profileCard h2 {
+
+  margin-bottom: 24px;
+
+  font-size: 28px;
+}
+
+/* INPUTS */
+
+.inputGrid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(240px,1fr));
+
+  gap: 18px;
+}
+
+.inputGrid input {
+
+  height: 55px;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 16px;
+
+  padding: 0 18px;
+
+  background: #111827;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+/* BUTTON */
+
+.saveBtn {
+
+  margin-top: 22px;
+
+  width: 180px;
+
+  height: 52px;
+
+  border: none;
+
+  border-radius: 16px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+/* ACTIVITY */
+
+.activityGrid {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px,1fr));
+
+  gap: 18px;
+}
+
+.activityBox {
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  padding: 26px;
+
+  border-radius: 22px;
+
+  text-align: center;
+}
+
+.activityBox h3 {
+
+  font-size: 30px;
+}
+
+.activityBox p {
+
+  margin-top: 10px;
+
+  font-size: 14px;
+}

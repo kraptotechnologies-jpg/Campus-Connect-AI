@@ -1,0 +1,199 @@
+/* src/pages/Papers.css */
+
+.papersLayout{
+
+  display:flex;
+
+  min-height:100vh;
+
+  background:
+    linear-gradient(
+      135deg,
+      #040816,
+      #07112b
+    );
+
+  color:white;
+}
+
+/* PAGE */
+
+.papersPage{
+
+  margin-left:240px;
+
+  padding:28px;
+
+  width:100%;
+
+  overflow-x:hidden;
+}
+
+/* TITLE */
+
+.pageTitle{
+
+  font-size:38px;
+
+  font-weight:800;
+
+  margin-bottom:30px;
+}
+
+/* SEM */
+
+.semesterSection{
+
+  margin-bottom:42px;
+}
+
+.semesterTitle{
+
+  font-size:26px;
+
+  margin-bottom:20px;
+
+  color:#8b5cf6;
+}
+
+/* GRID */
+
+.papersGrid{
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+  gap:22px;
+}
+
+/* CARD */
+
+.paperCard{
+
+  background:#0b1020;
+
+  border-radius:24px;
+
+  padding:24px;
+
+  min-height:220px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:space-between;
+
+  border:
+    1px solid rgba(255,255,255,0.05);
+
+  transition:0.3s;
+}
+
+.paperCard:hover{
+
+  transform:translateY(-6px);
+
+  box-shadow:
+    0 0 25px rgba(124,58,237,0.25);
+}
+
+/* SUBJECT */
+
+.paperCard h2{
+
+  font-size:28px;
+
+  line-height:1.2;
+
+  margin-bottom:14px;
+}
+
+/* YEAR */
+
+.paperYear{
+
+  font-size:18px;
+
+  color:#cbd5e1;
+
+  margin-bottom:10px;
+}
+
+/* SEM */
+
+.paperSem{
+
+  font-size:16px;
+
+  color:#8b5cf6;
+
+  font-weight:600;
+}
+
+/* BUTTON */
+
+.downloadBtn{
+
+  width:170px;
+
+  height:48px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #7c3aed,
+      #2563eb
+    );
+
+  color:white;
+
+  font-size:14px;
+
+  font-weight:700;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-decoration:none;
+
+  transition:0.3s;
+
+  cursor:pointer;
+}
+
+.downloadBtn:hover{
+
+  transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .papersPage{
+
+    margin-left:0;
+
+    padding:18px;
+  }
+
+  .papersGrid{
+
+    grid-template-columns:1fr;
+  }
+
+  .paperCard h2{
+
+    font-size:24px;
+  }
+}
