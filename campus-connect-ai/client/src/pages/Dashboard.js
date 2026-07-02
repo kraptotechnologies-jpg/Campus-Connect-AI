@@ -57,7 +57,7 @@ function Dashboard() {
     {
       id: 4,
       text:
-        "🔥 Daily study streak is active"
+        "🔥 Daily study streak is activen"
     }
 
   ];
